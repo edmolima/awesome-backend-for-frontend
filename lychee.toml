@@ -5,4 +5,8 @@ extensions = ["md"]
 max_retries = 2
 timeout = 20
 max_concurrency = 16
-exclude = ["^https://example\\.com"]
+exclude = [
+  "^https://example\\.com",
+  # Snapshots are permanent, but the archive often times out.
+  "^https://web\\.archive\\.org",
+]
