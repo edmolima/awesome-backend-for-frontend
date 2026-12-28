@@ -1,0 +1,8 @@
+# Statuses that mean "blocked or throttled for bots", not "dead":
+# 403 (Medium, Baeldung, O'Reilly, DZone) and 429.
+accept = ["200..=299", "403", "429"]
+extensions = ["md"]
+max_retries = 2
+timeout = 20
+max_concurrency = 16
+exclude = ["^https://example\\.com"]
