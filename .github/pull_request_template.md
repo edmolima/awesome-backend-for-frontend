@@ -1,17 +1,14 @@
-Please, before submit your PR, fill some info.
+### What does this change?
 
-### Is a correction or addition of content?
+- [ ] Adds a source
+- [ ] Fixes or replaces a link
+- [ ] Corrects information
+- [ ] Other
 
-- [ ] Correction.
-- [ ] Addition of content.
-- [ ] Other.
+### For new sources
 
-### Which category do you want to add?
+- [ ] I opened and read it.
+- [ ] It meets the [criteria](https://github.com/edmolima/awesome-backend-for-frontend/blob/main/CONTRIBUTING.md#what-gets-in).
+- [ ] It is in the period of its original publication date, with a level and a description.
 
-- [ ] Video.
-- [ ] Link.
-- [ ] Post.
-- [ ] Podcast.
-- [ ] Other.
-
-#### Additional Information (optional):
+### Why does it belong here?
